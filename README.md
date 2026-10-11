@@ -8,6 +8,8 @@
 
 [최신 버전 다운로드](https://github.com/cherub8128/Pi-Reader-Releases/releases/latest) · [앱 소개](https://pi-dimension.com/pages/pi-reader.html)
 
+**Windows — [Microsoft Store에서 Pi Image 설치](https://apps.microsoft.com/detail/9PCVP0FBQVTG)** (권장) · 경고 없이 설치되고 업데이트도 Store가 알아서 합니다. 아래 `.exe` 파일은 코드 서명이 없어 처음 실행할 때 SmartScreen 경고("Windows의 PC 보호")가 뜹니다. `추가 정보` → `실행`을 누르면 설치됩니다.
+
 - 첫 이미지를 표지로 보여 주는 폴더 서재와 읽던 위치 저장
 - 한 장·두 장·웹툰 보기, 좌우 읽기 방향, 확대·회전, 책갈피와 메모
 - 일반 이미지와 ZIP·CBZ 열기, 데스크톱에서는 RAR·CBR도 지원
@@ -18,7 +20,7 @@
 
 | 기기 | 선택할 파일 |
 | --- | --- |
-| Windows 10·11 64비트 | `windows-x64-setup.exe` 권장 · 설치 없이 쓰려면 `portable.exe` |
+| Windows 10·11 64비트 | [Microsoft Store](https://apps.microsoft.com/detail/9PCVP0FBQVTG) 권장 · 직접 설치는 `windows-x64-setup.exe` · 설치 없이 쓰려면 `portable.exe` |
 | Ubuntu·Debian 계열 64비트 | `linux-x64.deb` |
 | Linux 64비트, 설치 없이 실행 | `linux-x64.AppImage` — 파일 실행 권한을 허용한 뒤 열기 |
 | 그 외 Linux 64비트 | `linux-x64.tar.gz` — 압축 안의 실행 준비 안내 참고 |
